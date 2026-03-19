@@ -1,2 +1,3 @@
-# prime-quiz-platform-hhgr
-Automated issue comment bot repository
+# Prime Quiz Platform Hhgr
+
+Automated issue comment bot repository.
